@@ -74,7 +74,7 @@ The price that should be returned is as follow:
 
 > PORSCHE 500 EUR + 0,7% x Value of the Car
 
-The price should be displayed to the customer. Example of format: 1,500.34 EUR (so English style).
+The price should be displayed to the customer. Example of format: **1,500.34 EUR** (so English style).
 
 ## STEP 4 – Storage of all quick quotes
 
